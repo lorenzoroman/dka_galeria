@@ -22,7 +22,7 @@ class Gallery
                 COUNT(*) total
             FROM images
             GROUP BY folder
-            ORDER BY folder
+            ORDER BY folder DESC
             "
         );
 
